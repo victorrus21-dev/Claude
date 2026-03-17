@@ -1,0 +1,55 @@
+{
+  "generated": "2026-03-17T04:32:46.260703",
+  "layers": {
+    "permits": {
+      "date": "2025-12-01",
+      "jhx_weighted_index": 145.3907496819331,
+      "states": {
+        "TX": {
+          "latest_permits": 16692.4843914265,
+          "weight": 0.22
+        },
+        "FL": {
+          "latest_permits": 14454.7132792288,
+          "weight": 0.18
+        },
+        "NC": {
+          "latest_permits": 6414.03302317139,
+          "weight": 0.1
+        },
+        "GA": {
+          "latest_permits": 4920.45592056412,
+          "weight": 0.1
+        },
+        "AL": {
+          "latest_permits": 2094.16958912256,
+          "weight": 0.04
+        },
+        "SC": {
+          "latest_permits": 3541.08513995838,
+          "weight": 0.06
+        },
+        "VA": {
+          "latest_permits": 2164.34496481456,
+          "weight": 0.08
+        },
+        "TN": {
+          "latest_permits": 3692.38900835875,
+          "weight": 0.06
+        },
+        "CA": {
+          "latest_permits": 9759.17367287144,
+          "weight": 0.08
+        },
+        "WA": {
+          "latest_permits": 2989.18504375304,
+          "weight": 0.04
+        },
+        "NV": {
+          "latest_permits": 1494.08566418001,
+          "weight": 0.04
+        }
+      }
+    }
+  }
+}
